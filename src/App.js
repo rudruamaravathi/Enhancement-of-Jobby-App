@@ -1,17 +1,12 @@
 import {Switch, Route, Redirect} from 'react-router-dom'
-
 import Login from './components/Login'
 import Home from './components/Home'
-// import Home from './components/Home'
 import Jobs from './components/Jobs'
-import JobItemDetails from './components/JobItemDetails'
-import NotFound from './components/NotFound'
 import ProtectedRoute from './components/ProtectedRoute'
-
+import NotFound from './components/NotFound'
+import JobItemDetails from './components/JobItemDetails'
 
 import './App.css'
-
-
 
 // Replace your code here
 const App = () => (
